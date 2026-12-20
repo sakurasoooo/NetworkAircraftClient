@@ -1,5 +1,7 @@
 # NetworkAircraftClient
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 NetworkAircraftClient is a Unity-based game client for a multiplayer aircraft game. It connects to the `NetworkAircraftServer` to send player actions and receive game state updates, rendering the game world and interactions for the player.
 
 ## Features
